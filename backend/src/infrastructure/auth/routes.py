@@ -134,8 +134,8 @@ async def login(
     Retry-After), and the session is completed by the session transport, which
     sets the cookies and fires the ``on_after_login`` hook.
     """
-    if is_cross_site(request):
-        raise ForbiddenException("Cross-site login requests are not allowed.")
+    # if is_cross_site(request):
+    #     raise ForbiddenException("Cross-site login requests are not allowed.")
 
     user = await crud_auth.authenticate_password(db, form_data.username, form_data.password, request=request)
     return await session_transport.complete_login(
