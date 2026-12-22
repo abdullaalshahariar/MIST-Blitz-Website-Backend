@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const response = await api.post("/api/v1/auth/logout");
 
       showStatus("user-name", "Logging out...");
-      // window.location.assign("./login.html");
+      window.location.assign("./login.html");
     }
     catch(error){
       const status = error.response.status;
@@ -46,7 +46,7 @@ document.addEventListener("DOMContentLoaded", () => {
         showStatus("user-name", "Something went wrong!");
       }
 
-      // window.location.assign("./login.html"); 
+      window.location.assign("./login.html"); 
     }
   });
 

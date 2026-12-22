@@ -148,6 +148,12 @@ FEATURES: dict[str, Feature] = {
             ),
         },
     ),
+    "frontend": Feature(
+        paths=(
+            "backend/src/modules/frontend",
+            "backend/tests/unit/modules/frontend",
+        ),
+    ),
 }
 
 REQUIRES = {
@@ -157,6 +163,7 @@ REQUIRES = {
     "tier_limits": ("tiers", "ratelimit"),
     "api_keys": ("accounts",),
     "admin": ("accounts",),
+    "frontend": ("accounts",),
 }
 
 PRESETS: dict[str, tuple[str, ...]] = {
@@ -262,7 +269,7 @@ def _wiring_app(chosen: set[str]) -> str:
         "",
         "from ..infrastructure.composition import Lifecycle, RouterMount",
     ]
-    root_routers = "()"
+    root_router_names: list[str] = []
     throttle = "()"
     lifecycles: list[str] = []
     installers: list[str] = []
@@ -281,7 +288,7 @@ def _wiring_app(chosen: set[str]) -> str:
             "from ..modules.user.routes import router as users_router",
         ]
         user_mounts.append('RouterMount(users_router, "/users", throttled=True)')
-        root_routers = "accounts_root_routers"
+        root_router_names.append("*accounts_root_routers")
         lifecycles.append("accounts_lifecycle")
         installers.append("accounts_install")
         docs_guard = "get_current_superuser"
@@ -327,11 +334,20 @@ def _wiring_app(chosen: set[str]) -> str:
     if "admin" in chosen:
         imports.append("from ..interfaces.admin.initialize import install as admin_install")
         installers.append("admin_install")
+    if "frontend" in chosen:
+        imports.append("from ..modules.frontend.routes import router as frontend_router")
+        root_router_names.append("frontend_router")
 
     mounts = user_mounts + collection_mounts
 
     def tuple_of(items: list[str]) -> str:
         return "(\n    " + ",\n    ".join(items) + ",\n)" if items else "()"
+
+    root_routers = (
+        "accounts_root_routers"
+        if root_router_names == ["*accounts_root_routers"]
+        else tuple_of(root_router_names)
+    )
 
     return (
         '"""The composition root: what the app mounts, starts and installs."""\n\n'

@@ -9,12 +9,13 @@ from fastapi.responses import FileResponse, RedirectResponse
 from ...infrastructure.auth.dependencies import get_optional_user
 from .service import FrontendService
 
-router = APIRouter(tags=["Frontend"])
+router = APIRouter(prefix="/frontend", tags=["Frontend"])
 
 PUBLIC_FILES = {
     "index.html",
     "login.html",
     "signup.html",
+    "forgot-password.html",
 }
 
 PUBLIC_ASSET_DIRS = (
@@ -26,23 +27,13 @@ PUBLIC_ASSET_DIRS = (
     "assets/",
 )
 
-EXCLUDED_PATHS = (
-    "health",
-    "health/ready",
-    "admin",
-    "auth",
-    "api",
-    "docs",
-    "openapi.json",
-)
-
 
 @router.get("/{file_path:path}")
 async def serve_frontend(file_path: str = "", current_user: Annotated[dict | None, Depends(get_optional_user)] = None):
     """Serve a frontend file or redirect unauthenticated users to login.
 
     Allows anonymous access only to paths listed in PUBLIC_FILES; any other
-    requested path redirects unauthenticated visitors to `/login.html`.
+    requested path redirects unauthenticated visitors to `/frontend/login.html`.
 
     Args:
         file_path: Relative asset path within the frontend directory. Defaults
@@ -51,7 +42,7 @@ async def serve_frontend(file_path: str = "", current_user: Annotated[dict | Non
             anonymous requests.
 
     Returns:
-        A `RedirectResponse` (302) to `/login.html` for unauthenticated
+        A `RedirectResponse` (302) to `/frontend/login.html` for unauthenticated
         requests to non-public paths, or a `FileResponse` for valid files.
 
     Raises:
@@ -75,7 +66,7 @@ async def serve_frontend(file_path: str = "", current_user: Annotated[dict | Non
     # Redirect anonymous visitors to login.
     if not is_public and current_user is None:
         return RedirectResponse(
-            url="/login.html",
+            url="/frontend/login.html",
             status_code=302,
         )
 

@@ -47,7 +47,7 @@ def test_public_login_page(client, frontend_dir):
     login = frontend_dir / "login.html"
     login.write_text("<h1>Login</h1>")
 
-    response = client.get("/login.html")
+    response = client.get("/frontend/login.html")
 
     assert response.status_code == 200
     assert response.text == "<h1>Login</h1>"
@@ -57,7 +57,7 @@ def test_public_index_page(client, frontend_dir):
     index = frontend_dir / "index.html"
     index.write_text("<h1>Home</h1>")
 
-    response = client.get("/")
+    response = client.get("/frontend/")
 
     assert response.status_code == 200
     assert response.text == "<h1>Home</h1>"
@@ -70,10 +70,10 @@ def test_protected_page_redirects_anonymous_user(
     dashboard = frontend_dir / "dashboard.html"
     dashboard.write_text("<h1>Dashboard</h1>")
 
-    response = client.get("/dashboard.html")
+    response = client.get("/frontend/dashboard.html")
 
     assert response.status_code == 302
-    assert response.headers["location"] == "/login.html"
+    assert response.headers["location"] == "/frontend/login.html"
 
 
 def test_protected_page_served_to_authenticated_user(
@@ -90,7 +90,7 @@ def test_protected_page_served_to_authenticated_user(
         "email": "test@example.com",
     }
 
-    response = client.get("/dashboard.html")
+    response = client.get("/frontend/dashboard.html")
 
     assert response.status_code == 200
     assert response.text == "<h1>Dashboard</h1>"
@@ -103,7 +103,7 @@ def test_public_static_asset(client, frontend_dir):
     css = static_dir / "style.css"
     css.write_text("body { color: red; }")
 
-    response = client.get("/static/style.css")
+    response = client.get("/frontend/static/style.css")
 
     assert response.status_code == 200
     assert response.text == "body { color: red; }"
@@ -116,7 +116,7 @@ def test_public_js_asset(client, frontend_dir):
     js = js_dir / "app.js"
     js.write_text("console.log('hello');")
 
-    response = client.get("/js/app.js")
+    response = client.get("/frontend/js/app.js")
 
     assert response.status_code == 200
     assert response.text == "console.log('hello');"
@@ -133,7 +133,7 @@ def test_missing_protected_file_returns_404(
         "email": "test@example.com",
     }
 
-    response = client.get("/missing.html")
+    response = client.get("/frontend/missing.html")
 
     assert response.status_code == 404
 
