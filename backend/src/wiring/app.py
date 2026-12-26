@@ -28,6 +28,9 @@ from ..modules.rate_limit.routes import router as rate_limits_router
 from ..modules.rate_limit.routes import user_rate_limits_router
 from ..modules.role.routes import permissions_router, user_roles_router
 from ..modules.role.routes import router as roles_router
+
+# Teams module router
+from ..modules.teams.routes import router as teams_router
 from ..modules.tier.routes import router as tiers_router
 from ..modules.tier.routes import user_tier_router
 from ..modules.user.routes import router as users_router
@@ -43,6 +46,7 @@ ROUTER_MOUNTS: tuple[RouterMount, ...] = (
     RouterMount(api_keys_router, "/api-keys", throttled=True),
     RouterMount(permissions_router, "/permissions", throttled=True),
     RouterMount(roles_router, "/roles", throttled=True),
+    RouterMount(teams_router, "", throttled=True),
 )
 
 # Root-level routers are mounted without the /api/v1 prefix.
