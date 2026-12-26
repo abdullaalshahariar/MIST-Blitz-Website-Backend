@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MIST BLITZ — Formula Student Team</title>
+  <meta name="description" content="Bangladesh's Formula Student team engineering race cars from scratch at the Military Institute of Science and Technology.">
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@400;500;600&family=Viga&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/index.css">
+  <script src="js/index.js" defer></script>
+</head>
+<body>
+  <!-- ================= NAVBAR ================= -->
+  <nav id="navbar" class="navbar" aria-label="Primary navigation">
+    <div class="navbar-inner">
+      <a class="nav-logo" href="#home" aria-label="MIST BLITZ Home">
+        <img src="assets/logo-nav.png" alt="MIST BLITZ" width="144" height="58">
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#origin">Our Journey</a>
+        <a class="nav-link" href="#team">Teams</a>
+        <a class="nav-link" href="#machine">Our Cars</a>
+        <a class="nav-link" href="#sponsors">Sponsors</a>
+        <a class="nav-link" href="#news">News</a>
+        <a class="nav-link" href="#highlights">Highlights</a>
+        <a class="nav-link" href="#join">Join Us</a>
+      </div>
+
+      <div class="nav-actions">
+        <a class="nav-cta" href="#contact"><span>Contact Us</span></a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 5h16"></path>
+            <path d="M4 12h16"></path>
+            <path d="M4 19h16"></path>
+          </svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-menu" class="mobile-menu" hidden>
+    <a class="mobile-link active" href="#home">Home</a>
+    <a class="mobile-link" href="#about">About</a>
+    <a class="mobile-link" href="#origin">Our Journey</a>
+    <a class="mobile-link" href="#team">Teams</a>
+    <a class="mobile-link" href="#machine">Our Cars</a>
+    <a class="mobile-link" href="#sponsors">Sponsors</a>
+    <a class="mobile-link" href="#news">News</a>
+    <a class="mobile-link" href="#highlights">Highlights</a>
+    <a class="mobile-link" href="#join">Join Us</a>
+    <a class="mobile-cta" href="#contact">Contact Us</a>
+    <a class="mobile-portal" href="login.html">Member of Blitz? Sign In →</a>
+  </div>
+
+  <!-- ================= HERO ================= -->
+  <header id="home" class="hero">
+    <div class="hero-media">
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/slides/slide-1.jpg">
+        <source src="https://res.cloudinary.com/dnrubj8x4/video/upload/f_mp4,q_auto/hero-viedo_yzq8zl" type="video/mp4">
+      </video>
+      <div class="hero-overlay-bottom"></div>
+      <div class="hero-overlay-left"></div>
+    </div>
+
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="hero-topbar">
+      <span class="mono-label">LIVE · Season 01</span>
+      <span id="hero-timer" class="hero-timer">00:00.000</span>
+      <span class="mono-label">MB-F1.0 · Furiosa</span>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-title-wrap">
+        <h1 class="hero-title hero-title-white">MIST</h1>
+        <h1 class="hero-title hero-title-red">BLITZ</h1>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-copy">
+          <p class="hero-desc">
+            Bangladesh's Formula Student team engineering race cars from scratch at the Military Institute of Science and Technology.
+          </p>
+          <div class="hero-buttons">
+            <a class="btn-solid-red" href="#machine">Explore Furiosa 1.0</a>
+            <a class="btn-outline" href="#about">Our Story</a>
+          </div>
+        </div>
+
+        <div class="hero-stats" aria-label="Team highlights">
+          <div class="hero-stat">
+            <p class="hero-stat-val">FSC</p>
+            <p class="hero-stat-sub">China 2025</p>
+          </div>
+          <div class="hero-stat">
+            <p class="hero-stat-val">76</p>
+            <p class="hero-stat-sub">Teams Competed</p>
+          </div>
+          <div class="hero-stat">
+            <p class="hero-stat-val">01</p>
+            <p class="hero-stat-sub">Car Built</p>
+          </div>
+          <div class="hero-stat">
+            <p class="hero-stat-val">50+</p>
+            <p class="hero-stat-sub">Engineers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="dot-pattern" aria-hidden="true"></div>
+
+    <!-- ================= ABOUT / INTRO ================= -->
+    <section id="about" class="section intro-section">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="intro-text" data-reveal>
+            <p class="mono-label muted-30 mb-16">Military Institute of Science &amp; Technology · Bangladesh</p>
+            <h2 class="intro-heading">
+              Bangladesh's first Formula Student team to compete <span class="text-red">internationally.</span>
+            </h2>
+            <div class="intro-paragraphs">
+              <p>
+                MIST BLITZ is the Formula Student team of the Military Institute of Science and Technology in Bangladesh. Since starting in 2024 the team has competed internationally and became the first team from Bangladesh to run its car on a foreign track after passing technical inspection.
+              </p>
+              <p>
+                In Formula Student China 2025 the team represented Bangladesh with Furiosa 1.0 in its first international season.
+              </p>
+            </div>
+            <a class="btn-ghost-red group-link" href="#origin">
+              <span>Full Story</span>
+              <span class="arrow">→</span>
+            </a>
+          </div>
+
+          <div class="intro-image-card" data-reveal>
+            <img src="assets/china4.jpg" alt="MIST BLITZ at Formula Student China 2025" loading="lazy">
+            <div class="intro-image-fade"></div>
+            <div class="intro-image-badge">
+              <span>FSC 2025</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-bar" data-reveal>
+          <div class="stats-bar-item">
+            <p class="stats-bar-val">50+</p>
+            <p class="stats-bar-label">Engineers</p>
+          </div>
+          <div class="stats-bar-item">
+            <p class="stats-bar-val">01</p>
+            <p class="stats-bar-label">Car Built</p>
+          </div>
+          <div class="stats-bar-item">
+            <p class="stats-bar-val">76</p>
+            <p class="stats-bar-label">Teams Competed</p>
+          </div>
+          <div class="stats-bar-item">
+            <p class="stats-bar-val">2025</p>
+            <p class="stats-bar-label">Debut Season</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OUR ORIGIN ================= -->
+    <section id="origin" class="section origin-section">
+      <div class="container">
+        <h2 class="display-xl mb-40" data-reveal>OUR <span class="text-red">ORIGIN</span></h2>
+        <div class="origin-grid" data-reveal>
+          <p>
+            Founded in 2024 MIST BLITZ was created at the Military Institute of Science and Technology to turn classroom learning into real motorsport engineering through design manufacturing testing and validation.
+          </p>
+          <p>
+            In its first international season the team built Furiosa 1.0 and competed at Formula Student China 2025 where it became the first team from Bangladesh to run a car on a foreign track after passing technical inspection.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= THE MACHINE ================= -->
+    <section id="machine" class="section machine-section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="kicker">Season 2025</p>
+            <h2 class="display-lg">The <span class="text-red">Machine</span></h2>
+          </div>
+          <p class="section-head-note">
+            Furiosa 1.0 — Bangladesh's first Formula Student car to pass full international scrutineering and complete endurance laps.
+          </p>
+        </div>
+
+        <div class="machine-card" data-reveal>
+          <!-- Interactive Photo Slideshow -->
+          <div class="machine-gallery">
+            <div class="slide active" style="background-image: url('assets/slides/slide-1.jpg');" data-label="MB-F1.0 · FSC China 2025"></div>
+            <div class="slide" style="background-image: url('assets/slides/slide-2.jpg');" data-label="MB-F1.0 · Zhuhai Circuit"></div>
+            <div class="slide" style="background-image: url('assets/slides/slide-3.jpg');" data-label="MB-F1.0 · Paddock"></div>
+            <div class="slide" style="background-image: url('assets/slides/slide-4.jpg');" data-label="MB-F1.0 · Track"></div>
+            <div class="slide" style="background-image: url('assets/slides/slide-5.jpg');" data-label="MB-F1.0 · Testing"></div>
+
+            <div class="gallery-dim"></div>
+            <div class="gallery-fade"></div>
+
+            <div class="slide-dots" role="tablist" aria-label="Car photos">
+              <button class="slide-dot active" type="button" role="tab" aria-selected="true" aria-label="Photo 1" data-slide="0"></button>
+              <button class="slide-dot" type="button" role="tab" aria-selected="false" aria-label="Photo 2" data-slide="1"></button>
+              <button class="slide-dot" type="button" role="tab" aria-selected="false" aria-label="Photo 3" data-slide="2"></button>
+              <button class="slide-dot" type="button" role="tab" aria-selected="false" aria-label="Photo 4" data-slide="3"></button>
+              <button class="slide-dot" type="button" role="tab" aria-selected="false" aria-label="Photo 5" data-slide="4"></button>
+            </div>
+
+            <span class="gallery-tag gallery-tag-left">MB-F1.0</span>
+            <span id="slide-label" class="gallery-tag gallery-tag-right">MB-F1.0 · FSC China 2025</span>
+
+            <div class="gallery-caption">
+              <h3>FURIOSA 1.0</h3>
+              <p>KTM 390 Duke · 33.8 kW · 290 kg</p>
+            </div>
+          </div>
+
+          <!-- Key Specifications List -->
+          <div class="machine-specs">
+            <div class="specs-header">
+              <p>Key Specifications</p>
+            </div>
+            <button class="spec-item active" type="button" data-spec="0">
+              <span class="spec-bar"></span>
+              <span class="spec-label">Power Unit</span>
+              <span class="spec-value">KTM 390 Duke — 373.3cc</span>
+            </button>
+            <button class="spec-item" type="button" data-spec="1">
+              <span class="spec-bar"></span>
+              <span class="spec-label">Weight</span>
+              <span class="spec-value">290 kg (40:60 dist.)</span>
+            </button>
+            <button class="spec-item" type="button" data-spec="2">
+              <span class="spec-bar"></span>
+              <span class="spec-label">Max Output</span>
+              <span class="spec-value">33.8 kW @ 8,500 rpm</span>
+            </button>
+            <button class="spec-item" type="button" data-spec="3">
+              <span class="spec-bar"></span>
+              <span class="spec-label">Peak Torque</span>
+              <span class="spec-value">39 Nm @ 6,500 rpm</span>
+            </button>
+            <button class="spec-item" type="button" data-spec="4">
+              <span class="spec-bar"></span>
+              <span class="spec-label">Chassis</span>
+              <span class="spec-value">Steel Spaceframe</span>
+            </button>
+            <button class="spec-item" type="button" data-spec="5">
+              <span class="spec-bar"></span>
+              <span class="spec-label">Suspension</span>
+              <span class="spec-value">Double Wishbone Pushrod</span>
+            </button>
+            <button class="spec-item" type="button" data-spec="6">
+              <span class="spec-bar"></span>
+              <span class="spec-label">Tyres</span>
+              <span class="spec-value">Apollo Amazer 4G Life R13</span>
+            </button>
+            <div class="specs-footer">
+              <a class="btn-ghost-red group-link" href="#highlights">
+                <span>Full Specs</span>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skewed Red Marquee Ribbon -->
+      <div class="marquee-ribbon" aria-hidden="true">
+        <div class="marquee-track">
+          <span>FSC China 2025</span><span>•</span>
+          <span>Best Foreign Team</span><span>•</span>
+          <span>MIST BLITZ // DHAKA</span><span>•</span>
+          <span>Weight: 290kg</span><span>•</span>
+          <span>KTM 390 DUKE</span><span>•</span>
+          <span>373.3cc Engine</span><span>•</span>
+          <span>Peak Torque: 39Nm @ 6500rpm</span><span>•</span>
+          <span>Output: 33.8kW @ 8500rpm</span><span>•</span>
+          <span>Steel Spaceframe</span><span>•</span>
+          <span>Furiosa 1.0</span><span>•</span>
+          <span>FSC China 2025</span><span>•</span>
+          <span>Best Foreign Team</span><span>•</span>
+          <span>MIST BLITZ // DHAKA</span><span>•</span>
+          <span>Weight: 290kg</span><span>•</span>
+          <span>KTM 390 DUKE</span><span>•</span>
+          <span>373.3cc Engine</span><span>•</span>
+          <span>Peak Torque: 39Nm @ 6500rpm</span><span>•</span>
+          <span>Output: 33.8kW @ 8500rpm</span><span>•</span>
+          <span>Steel Spaceframe</span><span>•</span>
+          <span>Furiosa 1.0</span><span>•</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= KEY HIGHLIGHTS ================= -->
+    <section id="highlights" class="section highlights-section">
+      <div class="container">
+        <div class="section-head mb-64">
+          <div data-reveal>
+            <p class="kicker">Milestones &amp; Records</p>
+            <h2 class="display-lg">Key <span class="text-red">Highlights</span></h2>
+          </div>
+          <p class="section-head-mono" data-reveal>
+            What we've accomplished in our debut season.
+          </p>
+        </div>
+
+        <div class="achievement-banner" data-reveal>
+          <div class="achievement-bar"></div>
+          <div class="achievement-glow"></div>
+          <div class="achievement-brand">
+            <p class="kicker">Historic Achievement</p>
+            <p class="achievement-wordmark">MIST<br>BLITZ</p>
+          </div>
+          <div class="achievement-divider"></div>
+          <div class="achievement-body">
+            <p class="achievement-text">
+              Bangladesh's first Formula Student team to pass full technical scrutineering and complete endurance laps at an international Formula Student competition — FSC China 2025, Zhuhai International Circuit.
+            </p>
+            <div class="achievement-meta">
+              <span class="pulse-dot"></span>
+              <span class="mono-label muted-30">Formula Student China · Zhuhai · 2025</span>
+            </div>
+          </div>
+          <div class="achievement-stat">
+            <span class="mono-label muted-20">Competing Against</span>
+            <span class="achievement-stat-num">76</span>
+            <span class="mono-label muted-20">International Teams</span>
+          </div>
+        </div>
+
+        <div class="highlights-grid">
+          <article class="highlight-card featured" data-reveal>
+            <div class="card-top">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528"></path>
+              </svg>
+              <span class="card-num">01</span>
+            </div>
+            <p class="highlight-val">#1</p>
+            <p class="highlight-title">Bangladeshi Team</p>
+            <p class="highlight-desc">First Formula Student team from Bangladesh to compete on the international stage.</p>
+          </article>
+
+          <article class="highlight-card" data-reveal>
+            <div class="card-top">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978"></path>
+                <path d="M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978"></path>
+                <path d="M18 9h1.5a1 1 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"></path>
+                <path d="M6 9H4.5a1 1 0 0 1 0-5H6"></path>
+              </svg>
+              <span class="card-num">02</span>
+            </div>
+            <p class="highlight-val">FSC</p>
+            <p class="highlight-title">China 2025</p>
+            <p class="highlight-desc">Competed at Formula Student China at the Zhuhai International Circuit.</p>
+            <div class="card-hover-line"></div>
+          </article>
+
+          <article class="highlight-card" data-reveal>
+            <div class="card-top">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21.801 10A10 10 0 1 1 17 3.335"></path>
+                <path d="m9 11 3 3L22 4"></path>
+              </svg>
+              <span class="card-num">03</span>
+            </div>
+            <p class="highlight-val">100%</p>
+            <p class="highlight-title">Scrutineering Pass</p>
+            <p class="highlight-desc">Passed full technical scrutineering — the toughest gate in any Formula Student event.</p>
+            <div class="card-hover-line"></div>
+          </article>
+
+          <article class="highlight-card" data-reveal>
+            <div class="card-top">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="10" x2="14" y1="2" y2="2"></line>
+                <line x1="12" x2="15" y1="14" y2="11"></line>
+                <circle cx="12" cy="14" r="8"></circle>
+              </svg>
+              <span class="card-num">04</span>
+            </div>
+            <p class="highlight-val">22km</p>
+            <p class="highlight-title">Endurance Run</p>
+            <p class="highlight-desc">Completed the grueling 22km endurance event against 76 international teams.</p>
+            <div class="card-hover-line"></div>
+          </article>
+
+          <article class="highlight-card" data-reveal>
+            <div class="card-top">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+              </svg>
+              <span class="card-num">05</span>
+            </div>
+            <p class="highlight-val">50+</p>
+            <p class="highlight-title">Engineers</p>
+            <p class="highlight-desc">Cross-disciplinary team spanning mechanical, electronics, and software divisions.</p>
+            <div class="card-hover-line"></div>
+          </article>
+
+          <article class="highlight-card" data-reveal>
+            <div class="card-top">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path>
+              </svg>
+              <span class="card-num">06</span>
+            </div>
+            <p class="highlight-val">&lt;1yr</p>
+            <p class="highlight-title">Build Time</p>
+            <p class="highlight-desc">Designed, manufactured, and validated a full race car in under one year.</p>
+            <div class="card-hover-line"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= NEWS & UPDATES ================= -->
+    <section id="news" class="section news-section">
+      <div class="container">
+        <div class="section-head mb-48" data-reveal>
+          <div>
+            <p class="kicker">Latest Updates</p>
+            <h2 class="display-lg">News &amp; <span class="text-red">Updates</span></h2>
+          </div>
+        </div>
+        <!-- Cards are rendered from NEWS_ITEMS in js/index.js so they are easy to edit -->
+        <div id="news-grid" class="news-grid" data-reveal></div>
+      </div>
+    </section>
+
+    <!-- ================= SPONSORS ================= -->
+    <section id="sponsors" class="section sponsors-section">
+      <div class="container">
+        <div class="sponsors-head" data-reveal>
+          <h2 class="display-xl">Our <span class="text-red">Sponsors</span></h2>
+        </div>
+
+        <div class="logo-loop" aria-label="Our partners">
+          <div class="logo-loop-track">
+            <img src="assets/sponsors/sp9.png" alt="Strategic Partner" loading="lazy">
+            <img src="assets/sponsors/sp2.png" alt="Strategic Partner" loading="lazy">
+            <img src="assets/sponsors/sp3.png" alt="Strategic Partner" loading="lazy">
+            <img src="assets/sponsors/sp4.png" alt="Strategic Partner" loading="lazy">
+            <img src="assets/sponsors/sp5.png" alt="Strategic Partner" loading="lazy">
+            <img src="assets/sponsors/sp8.png" alt="Strategic Partner" loading="lazy">
+            <img src="assets/sponsors/sp6.png" alt="Strategic Partner" loading="lazy">
+            <img src="assets/sponsors/sp7.png" alt="Strategic Partner" loading="lazy">
+            <!-- Duplicated once for seamless infinite loop -->
+            <img src="assets/sponsors/sp9.png" alt="" aria-hidden="true" loading="lazy">
+            <img src="assets/sponsors/sp2.png" alt="" aria-hidden="true" loading="lazy">
+            <img src="assets/sponsors/sp3.png" alt="" aria-hidden="true" loading="lazy">
+            <img src="assets/sponsors/sp4.png" alt="" aria-hidden="true" loading="lazy">
+            <img src="assets/sponsors/sp5.png" alt="" aria-hidden="true" loading="lazy">
+            <img src="assets/sponsors/sp8.png" alt="" aria-hidden="true" loading="lazy">
+            <img src="assets/sponsors/sp6.png" alt="" aria-hidden="true" loading="lazy">
+            <img src="assets/sponsors/sp7.png" alt="" aria-hidden="true" loading="lazy">
+          </div>
+        </div>
+
+        <div class="sponsors-cta" data-reveal>
+          <div class="sponsors-quote">
+            <p class="sponsors-quote-title">The fuel behind <span class="text-red">Furiosa 1.0</span></p>
+            <p class="sponsors-quote-desc">
+              Our partners provide the high-precision hardware and strategic resources required to compete at the edge of physics. They don't just sponsor — they engineer the future with us.
+            </p>
+          </div>
+          <div class="sponsors-action">
+            <p class="mono-label muted-20">Interested in partnering with MIST BLITZ?</p>
+            <a class="btn-solid-red btn-lg" href="#contact">Become a Sponsor</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TEAM BLITZ / DIVISIONS ================= -->
+    <section id="team" class="section team-section">
+      <div class="dot-pattern subtle" aria-hidden="true"></div>
+      <div class="container relative-z">
+        <div class="section-head mb-80">
+          <div data-reveal>
+            <p class="kicker">Open Positions</p>
+            <h2 class="display-xl">TEAM <span class="text-red">BLITZ</span></h2>
+          </div>
+          <p class="section-head-mono" data-reveal>
+            We recruit across engineering and management. Find your division.
+          </p>
+        </div>
+
+        <!-- Technical Divisions -->
+        <div class="division-group">
+          <div class="group-divider">
+            <span class="divider-line"></span>
+            <span class="mono-label text-red-500">Technical Divisions</span>
+            <span class="divider-accent"></span>
+          </div>
+
+          <div class="tech-grid">
+            <article class="tech-card" data-reveal>
+              <div class="card-top-hover"></div>
+              <div class="tech-card-head">
+                <div class="tech-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                </div>
+                <span class="card-num dim">01</span>
+              </div>
+              <h3 class="tech-title">Chassis &amp; Aerodynamics</h3>
+              <p class="tech-desc">Engineering lightweight spaceframes and aero packages for peak cornering performance.</p>
+              <div class="skill-tags">
+                <span>SolidWorks</span>
+                <span>FEA</span>
+                <span>TIG Welding</span>
+                <span>CFD</span>
+              </div>
+            </article>
+
+            <article class="tech-card" data-reveal>
+              <div class="card-top-hover"></div>
+              <div class="tech-card-head">
+                <div class="tech-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path>
+                  </svg>
+                </div>
+                <span class="card-num dim">02</span>
+              </div>
+              <h3 class="tech-title">Suspension, Steering &amp; Braking</h3>
+              <p class="tech-desc">Optimizing vehicle kinematics through damping, precision steering, and thermal braking systems.</p>
+              <div class="skill-tags">
+                <span>Vehicle Dynamics</span>
+                <span>Kinematics</span>
+                <span>CAD</span>
+                <span>Testing</span>
+              </div>
+            </article>
+
+            <article class="tech-card" data-reveal>
+              <div class="card-top-hover"></div>
+              <div class="tech-card-head">
+                <div class="tech-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"></path>
+                    <circle cx="12" cy="12" r="3"></circle>
+                  </svg>
+                </div>
+                <span class="card-num dim">03</span>
+              </div>
+              <h3 class="tech-title">Powertrain</h3>
+              <p class="tech-desc">Managing power delivery, engine calibration, transmission efficiency, and cooling cycles.</p>
+              <div class="skill-tags">
+                <span>Engine Tuning</span>
+                <span>Thermodynamics</span>
+                <span>Fabrication</span>
+                <span>Dyno Testing</span>
+              </div>
+            </article>
+
+            <article class="tech-card" data-reveal>
+              <div class="card-top-hover"></div>
+              <div class="tech-card-head">
+                <div class="tech-icon">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path>
+                  </svg>
+                </div>
+                <span class="card-num dim">04</span>
+              </div>
+              <h3 class="tech-title">Electronics &amp; DAQ</h3>
+              <p class="tech-desc">Implementing sensor fusion, live telemetry, and custom wire harness architecture.</p>
+              <div class="skill-tags">
+                <span>PCB Design</span>
+                <span>Embedded C</span>
+                <span>CAN Bus</span>
+                <span>MATLAB</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Management Divisions -->
+        <div class="division-group mb-80">
+          <div class="group-divider">
+            <span class="divider-line"></span>
+            <span class="mono-label muted-30">Management Divisions</span>
+            <span class="divider-accent subtle"></span>
+          </div>
+
+          <div class="mgmt-grid">
+            <article class="mgmt-card" data-reveal>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <path d="M16 3.128a4 4 0 0 1 0 7.744"></path>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+              </svg>
+              <h4>Management</h4>
+              <p>Strategic oversight and cross-departmental coordination.</p>
+            </article>
+
+            <article class="mgmt-card" data-reveal>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" x2="12" y1="2" y2="22"></line>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+              <h4>Finance</h4>
+              <p>Budget management, sponsorship inflows, and procurement.</p>
+            </article>
+
+            <article class="mgmt-card" data-reveal>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"></path>
+                <path d="M12 22V12"></path>
+                <polyline points="3.29 7 12 12 20.71 7"></polyline>
+              </svg>
+              <h4>Logistics</h4>
+              <p>Supply chain and international vehicle transit operations.</p>
+            </article>
+
+            <article class="mgmt-card" data-reveal>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+                <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+                <path d="M10 9H8"></path>
+                <path d="M16 13H8"></path>
+                <path d="M16 17H8"></path>
+              </svg>
+              <h4>Documentation</h4>
+              <p>Engineering design reports and regulatory compliance.</p>
+            </article>
+
+            <article class="mgmt-card" data-reveal>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 3h20"></path>
+                <path d="M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3"></path>
+                <path d="m7 21 5-5 5 5"></path>
+              </svg>
+              <h4>Business Plan</h4>
+              <p>Engineering value translated into viable market models.</p>
+            </article>
+
+            <article class="mgmt-card" data-reveal>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path>
+                <circle cx="12" cy="13" r="3"></circle>
+              </svg>
+              <h4>Media</h4>
+              <p>Brand identity, visual storytelling, and social content.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-Width Join Banner -->
+      <div id="join" class="join-banner" data-reveal>
+        <h3>Ready to Join?</h3>
+        <p>Become part of Bangladesh's premier Formula Student team. Applications are open across all divisions.</p>
+        <div class="join-actions">
+          <a class="btn-white-outline" href="signup.html">Apply Now</a>
+          <a class="btn-white-outline" href="mailto:info@mistblitz.com">Email Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="contact" class="footer">
+    <div class="footer-lines" aria-hidden="true"></div>
+
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <!-- Brand & Contact -->
+        <div class="footer-brand">
+          <img src="assets/logo-footer.png" alt="MIST BLITZ" class="footer-logo" width="200" height="80" loading="lazy">
+          <div>
+            <span class="badge-yellow">Formula Student</span>
+          </div>
+          <p class="footer-desc">
+            Engineering excellence on the racetrack. Join us in pushing the boundaries of innovation!
+          </p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon bg-red">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+              </span>
+              <a href="mailto:info@mistblitz.com">info@mistblitz.com</a>
+            </li>
+            <li>
+              <span class="contact-icon bg-yellow">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <span>+880 XXXXXXXX</span>
+            </li>
+            <li>
+              <span class="contact-icon bg-blue">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <span>MIST Campus, Dhaka</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-heading text-red-500">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">→ About</a></li>
+            <li><a href="#machine">→ Our Car</a></li>
+            <li><a href="#team">→ Team</a></li>
+            <li><a href="#news">→ News</a></li>
+            <li><a href="#sponsors">→ Sponsors</a></li>
+            <li><a href="#highlights">→ Highlights</a></li>
+            <li><a href="#join">→ Join Us</a></li>
+            <li><a href="#contact">→ Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Competitions -->
+        <div>
+          <h4 class="footer-heading text-yellow">Competitions</h4>
+          <div class="comp-list">
+            <div class="comp-item completed">
+              <span class="comp-badge completed">Completed</span>
+              <p class="comp-name">Formula Student China 2025</p>
+              <p class="comp-loc">Zhuhai International Circuit</p>
+            </div>
+            <div class="comp-item upcoming">
+              <span class="comp-badge upcoming">Upcoming</span>
+              <p class="comp-name">Formula Student Japan 2026</p>
+              <p class="comp-loc">Japan</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Follow Us & Member Portal -->
+        <div>
+          <h4 class="footer-heading text-blue">Follow Us</h4>
+          <p class="footer-desc">Stay connected for the latest updates, photos, and race results!</p>
+          <div class="social-grid">
+            <a href="https://www.facebook.com/mistblitz" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-btn bg-blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/mistblitzfs" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-btn bg-pink">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="https://www.youtube.com/@mistblitz" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-btn bg-red-600">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"></path>
+                <path d="m10 15 5-3-5-3z"></path>
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/company/mistblitz" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-btn bg-blue-dark">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect width="4" height="12" x="2" y="9"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+          </div>
+
+          <a class="member-btn" href="login.html">Member of Blitz?</a>
+        </div>
+      </div>
+
+      <div class="footer-rule"></div>
+
+      <div class="footer-bottom">
+        <p>© 2026 MIST BLITZ Formula Student Team</p>
+        <div class="footer-tags">
+          <span class="tag-fast">Fast</span>
+          <span class="tag-fierce">Fierce</span>
+          <span class="tag-fearless">Fearless</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-star" aria-hidden="true"></div>
+  </footer>
+</body>
+</html>

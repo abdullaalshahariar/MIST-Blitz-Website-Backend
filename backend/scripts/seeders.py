@@ -7,8 +7,10 @@ from collections.abc import Awaitable, Callable
 
 from scripts.create_first_superuser import create_first_superuser
 from scripts.create_first_tier import create_first_tier
+from src.modules.teams.seeds import seed_positions
 
 SEEDERS: tuple[Callable[[], Awaitable[None]], ...] = (
     create_first_tier,
     create_first_superuser,
+    seed_positions,
 )
