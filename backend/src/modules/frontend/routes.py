@@ -16,6 +16,13 @@ PUBLIC_FILES = {
     "login.html",
     "signup.html",
     "forgot-password.html",
+    "reset-password.html",
+    "verify_email.html",
+}
+
+PAGE_ALIASES = {
+    "verify-email": "verify_email.html",
+    "reset-password": "reset-password.html",
 }
 
 PUBLIC_ASSET_DIRS = (
@@ -60,6 +67,7 @@ async def serve_frontend(file_path: str = "", current_user: Annotated[dict | Non
         )
 
     requested_path = PurePosixPath(requested_path).as_posix()
+    requested_path = PAGE_ALIASES.get(requested_path, requested_path)
 
     is_public = requested_path in PUBLIC_FILES or requested_path.startswith(PUBLIC_ASSET_DIRS)
 

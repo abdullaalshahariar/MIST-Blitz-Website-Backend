@@ -15,3 +15,41 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Password input with visibility toggle */
+.password-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.password-wrap .input {
+  width: 100%;
+  padding-right: 44px;
+}
+
+.password-wrap .btn-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+/* Hide password toggle icons by default */
+.btn-icon .icon-hide {
+  display: none;
+}
+
+/* Show crossed-out eye when password is visible */
+.btn-icon[aria-pressed="true"] .icon-show {
+  display: none;
+}
+
+.btn-icon[aria-pressed="true"] .icon-hide {
+  display: block;
+}

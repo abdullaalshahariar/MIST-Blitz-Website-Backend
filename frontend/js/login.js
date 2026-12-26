@@ -38,13 +38,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (error.response) {
             const status = error.response.status;
 
-            if (status === 401) {
-                showStatus("form-status", "Invalid username or password.");
-            }
-            else if (status === 429) {
-                showStatus("form-status", "Too many login attempts. Please try again later.");
-            }
-            else if (status === 422) {
+            if (status === 422) {
                 showStatus("form-status", "Please check your submitted information.");
             }
             else {
