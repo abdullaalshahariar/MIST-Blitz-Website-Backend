@@ -4,6 +4,7 @@ Written by the generator in `tools/removal_drill.py`, which a test compares this
 """
 
 from ..modules.role.admin import RoleAdmin, RolePermissionAdmin, UserRoleAdmin
+from ..modules.teams.admin import PositionAdmin, TeamAdmin, TeamMemberAdmin
 from ..modules.tier.admin import TierAdmin
 from ..modules.user.admin import UserAdmin
 
@@ -13,4 +14,7 @@ ADMIN_VIEWS: tuple[type, ...] = (
     RoleAdmin,
     RolePermissionAdmin,
     UserRoleAdmin,
+    TeamAdmin,
+    PositionAdmin,
+    TeamMemberAdmin,
 )
